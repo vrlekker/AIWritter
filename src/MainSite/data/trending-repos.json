@@ -1,5 +1,5 @@
 ﻿{
-  "generatedAtUtc": "2026-12-01T01:04:59.6489088Z",
+  "generatedAtUtc": "2026-12-02T10:07:14.1429686Z",
   "featuredFeedId": "csharp-repos",
   "totalItemCount": 12,
   "feeds": [
@@ -9,7 +9,7 @@
       "description": "Fresh .NET and C# projects gaining attention this week.",
       "itemType": "repository",
       "actionLabel": "View Repository",
-      "sourceQuery": "language:C# stars:>20 pushed:>2026-11-24 archived:false",
+      "sourceQuery": "language:C# stars:>20 pushed:>2026-11-25 archived:false",
       "items": [
         {
           "title": "v2rayN",
@@ -17,8 +17,8 @@
           "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
           "url": "https://github.com/2dust/v2rayN",
           "category": "C#",
-          "metric": "121,820 stars",
-          "publishedAtUtc": "2026-12-01T00:41:56.0000000Z"
+          "metric": "121,941 stars",
+          "publishedAtUtc": "2026-12-02T09:52:43.0000000Z"
         },
         {
           "title": "jellyfin",
@@ -26,8 +26,8 @@
           "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
           "url": "https://github.com/jellyfin/jellyfin",
           "category": "C#",
-          "metric": "59,948 stars",
-          "publishedAtUtc": "2026-12-01T00:28:07.0000000Z"
+          "metric": "59,983 stars",
+          "publishedAtUtc": "2026-12-02T09:55:35.0000000Z"
         },
         {
           "title": "PowerShell",
@@ -35,8 +35,8 @@
           "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
           "url": "https://github.com/PowerShell/PowerShell",
           "category": "C#",
-          "metric": "56,377 stars",
-          "publishedAtUtc": "2026-11-30T13:50:18.0000000Z"
+          "metric": "56,387 stars",
+          "publishedAtUtc": "2026-12-02T09:53:17.0000000Z"
         },
         {
           "title": "Files",
@@ -44,8 +44,8 @@
           "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
           "url": "https://github.com/files-community/Files",
           "category": "C#",
-          "metric": "46,905 stars",
-          "publishedAtUtc": "2026-11-30T23:44:39.0000000Z"
+          "metric": "46,936 stars",
+          "publishedAtUtc": "2026-12-02T09:55:41.0000000Z"
         },
         {
           "title": "ShareX",
@@ -53,8 +53,8 @@
           "summary": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a... Screen capture, file sharing and productivity tool For...",
           "url": "https://github.com/ShareX/ShareX",
           "category": "C#",
-          "metric": "41,537 stars",
-          "publishedAtUtc": "2026-12-01T00:40:58.0000000Z"
+          "metric": "41,597 stars",
+          "publishedAtUtc": "2026-12-02T09:32:56.0000000Z"
         },
         {
           "title": "aspnetcore",
@@ -62,8 +62,8 @@
           "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
           "url": "https://github.com/dotnet/aspnetcore",
           "category": "C#",
-          "metric": "38,551 stars",
-          "publishedAtUtc": "2026-12-01T00:15:36.0000000Z"
+          "metric": "38,555 stars",
+          "publishedAtUtc": "2026-12-02T09:33:01.0000000Z"
         }
       ]
     },
@@ -76,58 +76,58 @@
       "sourceQuery": "topic:ai stars:>150 archived:false",
       "items": [
         {
-          "title": "t3code",
-          "subtitle": "@pingdotgg",
-          "summary": "The best way to control Claude Code, Codex and more from any computer or phone T3 Code The open-source control plane for coding agents.",
-          "url": "https://github.com/pingdotgg/t3code",
-          "category": "TypeScript",
-          "metric": "85,064 stars",
-          "publishedAtUtc": "2026-12-01T01:04:53.0000000Z"
-        },
-        {
-          "title": "VoiceStudio",
-          "subtitle": "@debpalash",
-          "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing... Clone, design, dub, dictate, transcribe and narrate in 646...",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "category": "Python",
-          "metric": "120,926 stars",
-          "publishedAtUtc": "2026-12-01T01:03:50.0000000Z"
-        },
-        {
-          "title": "claude-seo",
-          "subtitle": "@AgriciDaniel",
-          "summary": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO... Claude SEO Free, open-source SEO audits inside .",
-          "url": "https://github.com/AgriciDaniel/claude-seo",
-          "category": "Python",
-          "metric": "33,623 stars",
-          "publishedAtUtc": "2026-12-01T01:02:35.0000000Z"
-        },
-        {
-          "title": "open-pencil",
-          "subtitle": "@open-pencil",
-          "summary": "AI-native design editor. Open-source Figma alternative. OpenPencil Open-source design editor.",
-          "url": "https://github.com/open-pencil/open-pencil",
-          "category": "TypeScript",
-          "metric": "10,218 stars",
-          "publishedAtUtc": "2026-12-01T00:41:36.0000000Z"
-        },
-        {
           "title": "openclaw",
           "subtitle": "@openclaw",
           "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. \uD83E\uDD9E OpenClaw \uD83E\uDD9E — Your assistant, on your devices, in your chats OpenClaw is an open-source AI assistant...",
           "url": "https://github.com/openclaw/openclaw",
           "category": "TypeScript",
-          "metric": "395,489 stars",
-          "publishedAtUtc": "2026-12-01T01:01:33.0000000Z"
+          "metric": "395,551 stars",
+          "publishedAtUtc": "2026-12-02T10:06:05.0000000Z"
         },
         {
-          "title": "hyperframes",
-          "subtitle": "@heygen-com",
-          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free... The open-source AI video editor: create, edit, remake.",
-          "url": "https://github.com/heygen-com/hyperframes",
+          "title": "ChinaStudyFree",
+          "subtitle": "@tanle-mtr",
+          "summary": "聪聪学堂 ChinaStudyFree · 四端（Web / Windows 桌面 / 安卓 / iOS）+ 四学段（小学/初中/高中/大学）完全免费的公益 AI 学习平台。纯原生 Android 内核（零... 聪聪学堂 · ChinaStudyFree 多端适配工程 把开源公益项目 ChinaStudyFree（免费、公益的小学 AI...",
+          "url": "https://github.com/tanle-mtr/ChinaStudyFree",
           "category": "TypeScript",
-          "metric": "93,393 stars",
-          "publishedAtUtc": "2026-12-01T01:02:48.0000000Z"
+          "metric": "230 stars",
+          "publishedAtUtc": "2026-12-01T15:37:34.0000000Z"
+        },
+        {
+          "title": "ComfyUI",
+          "subtitle": "@Comfy-Org",
+          "summary": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local... ComfyUI The most powerful and modular AI engine for content...",
+          "url": "https://github.com/Comfy-Org/ComfyUI",
+          "category": "Python",
+          "metric": "149,590 stars",
+          "publishedAtUtc": "2026-12-02T10:05:44.0000000Z"
+        },
+        {
+          "title": "macro",
+          "subtitle": "@macro-inc",
+          "summary": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with... The unified workspace for your team · · Feature requests ·...",
+          "url": "https://github.com/macro-inc/macro",
+          "category": "Rust",
+          "metric": "6,704 stars",
+          "publishedAtUtc": "2026-12-02T10:05:38.0000000Z"
+        },
+        {
+          "title": "supabase",
+          "subtitle": "@supabase",
+          "summary": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI... Supabase Supabase is the Postgres development platform.",
+          "url": "https://github.com/supabase/supabase",
+          "category": "TypeScript",
+          "metric": "115,751 stars",
+          "publishedAtUtc": "2026-12-02T10:04:51.0000000Z"
+        },
+        {
+          "title": "kindly-web-search-mcp-server",
+          "subtitle": "@Shelpuk-AI-Technology-Consulting",
+          "summary": "Kindly Web Search MCP Server: Web search + robust content retrieval for AI coding tools (Claude Code, Codex, Cursor... Improve AI-generated code quality by 20% Web search +...",
+          "url": "https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server",
+          "category": "Python",
+          "metric": "407 stars",
+          "publishedAtUtc": "2026-12-01T10:14:45.0000000Z"
         }
       ]
     }
@@ -139,8 +139,8 @@
       "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
       "url": "https://github.com/2dust/v2rayN",
       "category": "C#",
-      "metric": "121,820 stars",
-      "publishedAtUtc": "2026-12-01T00:41:56.0000000Z"
+      "metric": "121,941 stars",
+      "publishedAtUtc": "2026-12-02T09:52:43.0000000Z"
     },
     {
       "title": "jellyfin",
@@ -148,8 +148,8 @@
       "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
       "url": "https://github.com/jellyfin/jellyfin",
       "category": "C#",
-      "metric": "59,948 stars",
-      "publishedAtUtc": "2026-12-01T00:28:07.0000000Z"
+      "metric": "59,983 stars",
+      "publishedAtUtc": "2026-12-02T09:55:35.0000000Z"
     },
     {
       "title": "PowerShell",
@@ -157,8 +157,8 @@
       "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
       "url": "https://github.com/PowerShell/PowerShell",
       "category": "C#",
-      "metric": "56,377 stars",
-      "publishedAtUtc": "2026-11-30T13:50:18.0000000Z"
+      "metric": "56,387 stars",
+      "publishedAtUtc": "2026-12-02T09:53:17.0000000Z"
     },
     {
       "title": "Files",
@@ -166,8 +166,8 @@
       "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
       "url": "https://github.com/files-community/Files",
       "category": "C#",
-      "metric": "46,905 stars",
-      "publishedAtUtc": "2026-11-30T23:44:39.0000000Z"
+      "metric": "46,936 stars",
+      "publishedAtUtc": "2026-12-02T09:55:41.0000000Z"
     },
     {
       "title": "ShareX",
@@ -175,8 +175,8 @@
       "summary": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a... Screen capture, file sharing and productivity tool For...",
       "url": "https://github.com/ShareX/ShareX",
       "category": "C#",
-      "metric": "41,537 stars",
-      "publishedAtUtc": "2026-12-01T00:40:58.0000000Z"
+      "metric": "41,597 stars",
+      "publishedAtUtc": "2026-12-02T09:32:56.0000000Z"
     },
     {
       "title": "aspnetcore",
@@ -184,8 +184,8 @@
       "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
       "url": "https://github.com/dotnet/aspnetcore",
       "category": "C#",
-      "metric": "38,551 stars",
-      "publishedAtUtc": "2026-12-01T00:15:36.0000000Z"
+      "metric": "38,555 stars",
+      "publishedAtUtc": "2026-12-02T09:33:01.0000000Z"
     }
   ]
 }
