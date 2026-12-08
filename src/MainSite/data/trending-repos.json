@@ -1,5 +1,5 @@
 ﻿{
-  "generatedAtUtc": "2026-12-08T01:17:16.9114392Z",
+  "generatedAtUtc": "2026-12-08T23:07:01.2020987Z",
   "featuredFeedId": "csharp-repos",
   "totalItemCount": 12,
   "feeds": [
@@ -17,8 +17,8 @@
           "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
           "url": "https://github.com/2dust/v2rayN",
           "category": "C#",
-          "metric": "122,346 stars",
-          "publishedAtUtc": "2026-12-08T01:13:58.0000000Z"
+          "metric": "122,399 stars",
+          "publishedAtUtc": "2026-12-08T21:51:51.0000000Z"
         },
         {
           "title": "jellyfin",
@@ -26,8 +26,8 @@
           "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
           "url": "https://github.com/jellyfin/jellyfin",
           "category": "C#",
-          "metric": "60,253 stars",
-          "publishedAtUtc": "2026-12-08T00:59:46.0000000Z"
+          "metric": "60,296 stars",
+          "publishedAtUtc": "2026-12-08T22:21:53.0000000Z"
         },
         {
           "title": "PowerShell",
@@ -35,8 +35,8 @@
           "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
           "url": "https://github.com/PowerShell/PowerShell",
           "category": "C#",
-          "metric": "56,435 stars",
-          "publishedAtUtc": "2026-12-08T00:16:48.0000000Z"
+          "metric": "56,447 stars",
+          "publishedAtUtc": "2026-12-08T23:02:52.0000000Z"
         },
         {
           "title": "Files",
@@ -44,8 +44,8 @@
           "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
           "url": "https://github.com/files-community/Files",
           "category": "C#",
-          "metric": "47,030 stars",
-          "publishedAtUtc": "2026-12-08T00:33:55.0000000Z"
+          "metric": "47,068 stars",
+          "publishedAtUtc": "2026-12-08T21:13:39.0000000Z"
         },
         {
           "title": "aspnetcore",
@@ -53,8 +53,8 @@
           "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
           "url": "https://github.com/dotnet/aspnetcore",
           "category": "C#",
-          "metric": "38,568 stars",
-          "publishedAtUtc": "2026-12-07T22:44:02.0000000Z"
+          "metric": "38,573 stars",
+          "publishedAtUtc": "2026-12-08T23:02:47.0000000Z"
         },
         {
           "title": "Filee",
@@ -62,8 +62,8 @@
           "summary": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
           "url": "https://github.com/KnifeLemon/Filee",
           "category": "C#",
-          "metric": "34,585 stars",
-          "publishedAtUtc": "2026-12-08T01:17:16.0000000Z"
+          "metric": "34,826 stars",
+          "publishedAtUtc": "2026-12-08T22:56:44.0000000Z"
         }
       ]
     },
@@ -76,31 +76,31 @@
       "sourceQuery": "topic:ai stars:>150 archived:false",
       "items": [
         {
-          "title": "unsloth",
-          "subtitle": "@unslothai",
-          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4... Unsloth is the first desktop app to run and train models.",
-          "url": "https://github.com/unslothai/unsloth",
-          "category": "Python",
-          "metric": "82,125 stars",
-          "publishedAtUtc": "2026-12-08T01:16:38.0000000Z"
+          "title": "CopilotKit",
+          "subtitle": "@CopilotKit",
+          "summary": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol Docs · Examples · Intelligence · OpenBot · Discord CopilotKit...",
+          "url": "https://github.com/CopilotKit/CopilotKit",
+          "category": "TypeScript",
+          "metric": "39,202 stars",
+          "publishedAtUtc": "2026-12-08T22:53:46.0000000Z"
         },
         {
-          "title": "superpowers",
-          "subtitle": "@obra",
-          "summary": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on...",
-          "url": "https://github.com/obra/superpowers",
-          "category": "Shell",
-          "metric": "334,470 stars",
-          "publishedAtUtc": "2026-12-08T01:15:24.0000000Z"
+          "title": "impeccable",
+          "subtitle": "@pbakaus",
+          "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI... Impeccable The bar for what you ship when you build with AI...",
+          "url": "https://github.com/pbakaus/impeccable",
+          "category": "Rust",
+          "metric": "124,091 stars",
+          "publishedAtUtc": "2026-12-08T23:06:36.0000000Z"
         },
         {
-          "title": "agentrt",
-          "subtitle": "@openairymax",
-          "summary": "Airymax AgentRT Transcend context limits. Achieve near-infinite memory. AgentRT .github/ — 自动化与发布工程 本目录承载 AgentRT 仓库的自动化工程：跨平台构建与测试、静态质量门禁、 sanitizer...",
-          "url": "https://github.com/openairymax/agentrt",
-          "category": "C",
-          "metric": "1,244 stars",
-          "publishedAtUtc": "2026-12-06T18:31:01.0000000Z"
+          "title": "worldmonitor",
+          "subtitle": "@koala73",
+          "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping... World Monitor 简体中文 日本語 Русский Real-time global...",
+          "url": "https://github.com/koala73/worldmonitor",
+          "category": "TypeScript",
+          "metric": "91,682 stars",
+          "publishedAtUtc": "2026-12-08T23:06:14.0000000Z"
         },
         {
           "title": "rea",
@@ -108,26 +108,26 @@
           "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: REA: Reverse Engineer Anything See a feature you like.",
           "url": "https://github.com/morluto/rea",
           "category": "TypeScript",
-          "metric": "492,559 stars",
-          "publishedAtUtc": "2026-12-08T01:16:24.0000000Z"
+          "metric": "493,668 stars",
+          "publishedAtUtc": "2026-12-08T23:05:54.0000000Z"
         },
         {
-          "title": "aidevops",
-          "subtitle": "@marcusquinn",
-          "summary": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and... AI DevOps Framework aidevops.sh is an OpenCode plugin and...",
-          "url": "https://github.com/marcusquinn/aidevops",
-          "category": "Shell",
-          "metric": "483 stars",
-          "publishedAtUtc": "2026-12-07T12:38:58.0000000Z"
+          "title": "hyperframes",
+          "subtitle": "@heygen-com",
+          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free... The open-source AI video editor: create, edit, remake.",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "category": "TypeScript",
+          "metric": "97,545 stars",
+          "publishedAtUtc": "2026-12-08T23:06:22.0000000Z"
         },
         {
-          "title": "and-code",
-          "subtitle": "@yuga-hashimoto",
-          "summary": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required. AndCode Run coding agents locally on Android through a native GUI — no terminal...",
-          "url": "https://github.com/yuga-hashimoto/and-code",
-          "category": "Kotlin",
-          "metric": "450 stars",
-          "publishedAtUtc": "2026-12-07T21:56:21.0000000Z"
+          "title": "unsloth",
+          "subtitle": "@unslothai",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4... Unsloth is the first desktop app to run and train models.",
+          "url": "https://github.com/unslothai/unsloth",
+          "category": "Python",
+          "metric": "82,518 stars",
+          "publishedAtUtc": "2026-12-08T23:05:28.0000000Z"
         }
       ]
     }
@@ -139,8 +139,8 @@
       "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
       "url": "https://github.com/2dust/v2rayN",
       "category": "C#",
-      "metric": "122,346 stars",
-      "publishedAtUtc": "2026-12-08T01:13:58.0000000Z"
+      "metric": "122,399 stars",
+      "publishedAtUtc": "2026-12-08T21:51:51.0000000Z"
     },
     {
       "title": "jellyfin",
@@ -148,8 +148,8 @@
       "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
       "url": "https://github.com/jellyfin/jellyfin",
       "category": "C#",
-      "metric": "60,253 stars",
-      "publishedAtUtc": "2026-12-08T00:59:46.0000000Z"
+      "metric": "60,296 stars",
+      "publishedAtUtc": "2026-12-08T22:21:53.0000000Z"
     },
     {
       "title": "PowerShell",
@@ -157,8 +157,8 @@
       "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
       "url": "https://github.com/PowerShell/PowerShell",
       "category": "C#",
-      "metric": "56,435 stars",
-      "publishedAtUtc": "2026-12-08T00:16:48.0000000Z"
+      "metric": "56,447 stars",
+      "publishedAtUtc": "2026-12-08T23:02:52.0000000Z"
     },
     {
       "title": "Files",
@@ -166,8 +166,8 @@
       "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
       "url": "https://github.com/files-community/Files",
       "category": "C#",
-      "metric": "47,030 stars",
-      "publishedAtUtc": "2026-12-08T00:33:55.0000000Z"
+      "metric": "47,068 stars",
+      "publishedAtUtc": "2026-12-08T21:13:39.0000000Z"
     },
     {
       "title": "aspnetcore",
@@ -175,8 +175,8 @@
       "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
       "url": "https://github.com/dotnet/aspnetcore",
       "category": "C#",
-      "metric": "38,568 stars",
-      "publishedAtUtc": "2026-12-07T22:44:02.0000000Z"
+      "metric": "38,573 stars",
+      "publishedAtUtc": "2026-12-08T23:02:47.0000000Z"
     },
     {
       "title": "Filee",
@@ -184,8 +184,8 @@
       "summary": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
       "url": "https://github.com/KnifeLemon/Filee",
       "category": "C#",
-      "metric": "34,585 stars",
-      "publishedAtUtc": "2026-12-08T01:17:16.0000000Z"
+      "metric": "34,826 stars",
+      "publishedAtUtc": "2026-12-08T22:56:44.0000000Z"
     }
   ]
 }
