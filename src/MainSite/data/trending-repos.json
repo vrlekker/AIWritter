@@ -1,5 +1,5 @@
 ﻿{
-  "generatedAtUtc": "2026-12-10T02:24:55.4909890Z",
+  "generatedAtUtc": "2026-12-11T05:18:47.5825068Z",
   "featuredFeedId": "csharp-repos",
   "totalItemCount": 12,
   "feeds": [
@@ -9,7 +9,7 @@
       "description": "Fresh .NET and C# projects gaining attention this week.",
       "itemType": "repository",
       "actionLabel": "View Repository",
-      "sourceQuery": "language:C# stars:>20 pushed:>2026-12-03 archived:false",
+      "sourceQuery": "language:C# stars:>20 pushed:>2026-12-04 archived:false",
       "items": [
         {
           "title": "v2rayN",
@@ -17,8 +17,8 @@
           "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
           "url": "https://github.com/2dust/v2rayN",
           "category": "C#",
-          "metric": "122,490 stars",
-          "publishedAtUtc": "2026-12-10T02:13:34.0000000Z"
+          "metric": "122,577 stars",
+          "publishedAtUtc": "2026-12-11T05:15:14.0000000Z"
         },
         {
           "title": "jellyfin",
@@ -26,8 +26,8 @@
           "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
           "url": "https://github.com/jellyfin/jellyfin",
           "category": "C#",
-          "metric": "60,342 stars",
-          "publishedAtUtc": "2026-12-10T01:38:46.0000000Z"
+          "metric": "60,374 stars",
+          "publishedAtUtc": "2026-12-11T02:13:28.0000000Z"
         },
         {
           "title": "PowerShell",
@@ -35,8 +35,8 @@
           "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
           "url": "https://github.com/PowerShell/PowerShell",
           "category": "C#",
-          "metric": "56,462 stars",
-          "publishedAtUtc": "2026-12-10T00:55:15.0000000Z"
+          "metric": "56,478 stars",
+          "publishedAtUtc": "2026-12-11T05:18:01.0000000Z"
         },
         {
           "title": "Files",
@@ -44,8 +44,8 @@
           "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
           "url": "https://github.com/files-community/Files",
           "category": "C#",
-          "metric": "47,114 stars",
-          "publishedAtUtc": "2026-12-10T02:14:17.0000000Z"
+          "metric": "47,158 stars",
+          "publishedAtUtc": "2026-12-11T04:44:00.0000000Z"
         },
         {
           "title": "aspnetcore",
@@ -53,17 +53,17 @@
           "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
           "url": "https://github.com/dotnet/aspnetcore",
           "category": "C#",
-          "metric": "38,565 stars",
-          "publishedAtUtc": "2026-12-09T23:26:50.0000000Z"
+          "metric": "38,566 stars",
+          "publishedAtUtc": "2026-12-11T04:59:16.0000000Z"
         },
         {
           "title": "Filee",
           "subtitle": "@KnifeLemon",
-          "summary": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
+          "summary": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
           "url": "https://github.com/KnifeLemon/Filee",
           "category": "C#",
-          "metric": "35,151 stars",
-          "publishedAtUtc": "2026-12-10T02:12:41.0000000Z"
+          "metric": "35,414 stars",
+          "publishedAtUtc": "2026-12-11T04:48:59.0000000Z"
         }
       ]
     },
@@ -76,13 +76,13 @@
       "sourceQuery": "topic:ai stars:>150 archived:false",
       "items": [
         {
-          "title": "aidevops",
-          "subtitle": "@marcusquinn",
-          "summary": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and... AI DevOps Framework aidevops.sh is an OpenCode plugin and...",
-          "url": "https://github.com/marcusquinn/aidevops",
-          "category": "Shell",
-          "metric": "484 stars",
-          "publishedAtUtc": "2026-12-10T02:05:29.0000000Z"
+          "title": "patchmind-free-api-for-blender",
+          "subtitle": "@onuncapca1973",
+          "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture... Patchmind Free AI for Blender that edits only what you select.",
+          "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+          "category": "Repository",
+          "metric": "715 stars",
+          "publishedAtUtc": "2026-12-11T03:55:30.0000000Z"
         },
         {
           "title": "t3code",
@@ -90,35 +90,8 @@
           "summary": "The best way to control Claude Code, Codex and more from any computer or phone T3 Code The open-source control plane for coding agents.",
           "url": "https://github.com/pingdotgg/t3code",
           "category": "TypeScript",
-          "metric": "94,785 stars",
-          "publishedAtUtc": "2026-12-10T02:24:28.0000000Z"
-        },
-        {
-          "title": "hyperframes",
-          "subtitle": "@heygen-com",
-          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free... The open-source AI video editor: create, edit, remake.",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "category": "TypeScript",
-          "metric": "98,015 stars",
-          "publishedAtUtc": "2026-12-10T02:24:08.0000000Z"
-        },
-        {
-          "title": "firecrawl",
-          "subtitle": "@firecrawl",
-          "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to... - \uD83D\uDD25 Firecrawl Knowledge infrastructure to make your agents...",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "category": "TypeScript",
-          "metric": "218,717 stars",
-          "publishedAtUtc": "2026-12-10T02:23:35.0000000Z"
-        },
-        {
-          "title": "omnigent",
-          "subtitle": "@omnigent-ai",
-          "summary": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom... Omnigent The open-source meta-harness for all your AI...",
-          "url": "https://github.com/omnigent-ai/omnigent",
-          "category": "Python",
-          "metric": "11,736 stars",
-          "publishedAtUtc": "2026-12-10T02:22:11.0000000Z"
+          "metric": "96,120 stars",
+          "publishedAtUtc": "2026-12-11T05:18:20.0000000Z"
         },
         {
           "title": "rea",
@@ -126,8 +99,35 @@
           "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: REA: Reverse Engineer Anything See a feature you like.",
           "url": "https://github.com/morluto/rea",
           "category": "TypeScript",
-          "metric": "494,831 stars",
-          "publishedAtUtc": "2026-12-10T02:24:04.0000000Z"
+          "metric": "495,920 stars",
+          "publishedAtUtc": "2026-12-11T05:16:28.0000000Z"
+        },
+        {
+          "title": "hermes-agent",
+          "subtitle": "@NousResearch",
+          "summary": "The agent that grows with you Hermes Agent ☤ The self-improving AI agent built by Nous Research.",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "category": "Python",
+          "metric": "270,357 stars",
+          "publishedAtUtc": "2026-12-11T05:17:47.0000000Z"
+        },
+        {
+          "title": "claude-mem",
+          "subtitle": "@thedotmack",
+          "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses... &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; \uD83C\uDDE8\uD83C\uDDF3 中文 • \uD83C\uDDF9\uD83C\uDDFC 繁體中文...",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "category": "TypeScript",
+          "metric": "122,527 stars",
+          "publishedAtUtc": "2026-12-11T05:17:20.0000000Z"
+        },
+        {
+          "title": "pdd",
+          "subtitle": "@promptdriven",
+          "summary": "Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output. Run your prompts before code exists.",
+          "url": "https://github.com/promptdriven/pdd",
+          "category": "Rust",
+          "metric": "1,441 stars",
+          "publishedAtUtc": "2026-12-11T05:15:27.0000000Z"
         }
       ]
     }
@@ -139,8 +139,8 @@
       "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
       "url": "https://github.com/2dust/v2rayN",
       "category": "C#",
-      "metric": "122,490 stars",
-      "publishedAtUtc": "2026-12-10T02:13:34.0000000Z"
+      "metric": "122,577 stars",
+      "publishedAtUtc": "2026-12-11T05:15:14.0000000Z"
     },
     {
       "title": "jellyfin",
@@ -148,8 +148,8 @@
       "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
       "url": "https://github.com/jellyfin/jellyfin",
       "category": "C#",
-      "metric": "60,342 stars",
-      "publishedAtUtc": "2026-12-10T01:38:46.0000000Z"
+      "metric": "60,374 stars",
+      "publishedAtUtc": "2026-12-11T02:13:28.0000000Z"
     },
     {
       "title": "PowerShell",
@@ -157,8 +157,8 @@
       "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
       "url": "https://github.com/PowerShell/PowerShell",
       "category": "C#",
-      "metric": "56,462 stars",
-      "publishedAtUtc": "2026-12-10T00:55:15.0000000Z"
+      "metric": "56,478 stars",
+      "publishedAtUtc": "2026-12-11T05:18:01.0000000Z"
     },
     {
       "title": "Files",
@@ -166,8 +166,8 @@
       "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
       "url": "https://github.com/files-community/Files",
       "category": "C#",
-      "metric": "47,114 stars",
-      "publishedAtUtc": "2026-12-10T02:14:17.0000000Z"
+      "metric": "47,158 stars",
+      "publishedAtUtc": "2026-12-11T04:44:00.0000000Z"
     },
     {
       "title": "aspnetcore",
@@ -175,17 +175,17 @@
       "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
       "url": "https://github.com/dotnet/aspnetcore",
       "category": "C#",
-      "metric": "38,565 stars",
-      "publishedAtUtc": "2026-12-09T23:26:50.0000000Z"
+      "metric": "38,566 stars",
+      "publishedAtUtc": "2026-12-11T04:59:16.0000000Z"
     },
     {
       "title": "Filee",
       "subtitle": "@KnifeLemon",
-      "summary": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
+      "summary": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
       "url": "https://github.com/KnifeLemon/Filee",
       "category": "C#",
-      "metric": "35,151 stars",
-      "publishedAtUtc": "2026-12-10T02:12:41.0000000Z"
+      "metric": "35,414 stars",
+      "publishedAtUtc": "2026-12-11T04:48:59.0000000Z"
     }
   ]
 }
