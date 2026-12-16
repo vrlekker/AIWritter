@@ -1,5 +1,5 @@
 ﻿{
-  "generatedAtUtc": "2026-12-16T05:34:31.5280881Z",
+  "generatedAtUtc": "2026-12-16T20:47:11.1204935Z",
   "featuredFeedId": "csharp-repos",
   "totalItemCount": 12,
   "feeds": [
@@ -17,8 +17,8 @@
           "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
           "url": "https://github.com/2dust/v2rayN",
           "category": "C#",
-          "metric": "122,912 stars",
-          "publishedAtUtc": "2026-12-16T05:03:49.0000000Z"
+          "metric": "122,981 stars",
+          "publishedAtUtc": "2026-12-16T19:16:22.0000000Z"
         },
         {
           "title": "jellyfin",
@@ -26,8 +26,8 @@
           "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
           "url": "https://github.com/jellyfin/jellyfin",
           "category": "C#",
-          "metric": "60,569 stars",
-          "publishedAtUtc": "2026-12-16T05:29:11.0000000Z"
+          "metric": "60,587 stars",
+          "publishedAtUtc": "2026-12-16T20:30:59.0000000Z"
         },
         {
           "title": "PowerShell",
@@ -35,8 +35,8 @@
           "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
           "url": "https://github.com/PowerShell/PowerShell",
           "category": "C#",
-          "metric": "56,545 stars",
-          "publishedAtUtc": "2026-12-16T05:33:50.0000000Z"
+          "metric": "56,554 stars",
+          "publishedAtUtc": "2026-12-16T20:37:34.0000000Z"
         },
         {
           "title": "Files",
@@ -44,8 +44,8 @@
           "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
           "url": "https://github.com/files-community/Files",
           "category": "C#",
-          "metric": "47,290 stars",
-          "publishedAtUtc": "2026-12-16T05:25:32.0000000Z"
+          "metric": "47,302 stars",
+          "publishedAtUtc": "2026-12-16T19:55:23.0000000Z"
         },
         {
           "title": "ShareX",
@@ -53,8 +53,8 @@
           "summary": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a... Screen capture, file sharing and productivity tool For...",
           "url": "https://github.com/ShareX/ShareX",
           "category": "C#",
-          "metric": "42,292 stars",
-          "publishedAtUtc": "2026-12-16T05:10:46.0000000Z"
+          "metric": "42,329 stars",
+          "publishedAtUtc": "2026-12-16T20:09:57.0000000Z"
         },
         {
           "title": "aspnetcore",
@@ -62,8 +62,8 @@
           "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
           "url": "https://github.com/dotnet/aspnetcore",
           "category": "C#",
-          "metric": "38,582 stars",
-          "publishedAtUtc": "2026-12-15T23:41:57.0000000Z"
+          "metric": "38,584 stars",
+          "publishedAtUtc": "2026-12-16T18:41:32.0000000Z"
         }
       ]
     },
@@ -76,49 +76,22 @@
       "sourceQuery": "topic:ai stars:>150 archived:false",
       "items": [
         {
-          "title": "Decepticon",
-          "subtitle": "@BitterSecurity",
-          "summary": "Autonomous Hacking Agent for Red Team Decepticon — Autonomous Red Team Agent Project status: We’re porting all of Decepticon to Rust.",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "category": "Python",
-          "metric": "16,546 stars",
-          "publishedAtUtc": "2026-12-16T05:34:27.0000000Z"
+          "title": "aidevops",
+          "subtitle": "@marcusquinn",
+          "summary": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and... AI DevOps Framework aidevops.sh is a free, open-source AI...",
+          "url": "https://github.com/marcusquinn/aidevops",
+          "category": "Shell",
+          "metric": "488 stars",
+          "publishedAtUtc": "2026-12-14T13:24:24.0000000Z"
         },
         {
-          "title": "hyperframes",
-          "subtitle": "@heygen-com",
-          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free... The open-source AI video editor: create, edit, remake.",
-          "url": "https://github.com/heygen-com/hyperframes",
+          "title": "t3code",
+          "subtitle": "@pingdotgg",
+          "summary": "The best way to control Claude Code, Codex and more from any computer or phone T3 Code The open-source control plane for coding agents.",
+          "url": "https://github.com/pingdotgg/t3code",
           "category": "TypeScript",
-          "metric": "107,167 stars",
-          "publishedAtUtc": "2026-12-16T05:34:07.0000000Z"
-        },
-        {
-          "title": "awesome-claude-skills",
-          "subtitle": "@karanb192",
-          "summary": "\uD83C\uDFAF The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost... Find a skill for the task at hand.",
-          "url": "https://github.com/karanb192/awesome-claude-skills",
-          "category": "Repository",
-          "metric": "626 stars",
-          "publishedAtUtc": "2026-12-15T15:48:29.0000000Z"
-        },
-        {
-          "title": "hermes-agent",
-          "subtitle": "@NousResearch",
-          "summary": "The agent that grows with you Hermes Agent ☤ The self-improving AI agent built by Nous Research.",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "category": "Python",
-          "metric": "273,149 stars",
-          "publishedAtUtc": "2026-12-16T05:32:25.0000000Z"
-        },
-        {
-          "title": "unsloth",
-          "subtitle": "@unslothai",
-          "summary": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma... Unsloth is the first desktop app to run and train models.",
-          "url": "https://github.com/unslothai/unsloth",
-          "category": "Python",
-          "metric": "84,260 stars",
-          "publishedAtUtc": "2026-12-16T05:31:33.0000000Z"
+          "metric": "102,837 stars",
+          "publishedAtUtc": "2026-12-16T20:46:42.0000000Z"
         },
         {
           "title": "rea",
@@ -126,8 +99,35 @@
           "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: REA: Reverse Engineer Anything See a feature you like.",
           "url": "https://github.com/morluto/rea",
           "category": "TypeScript",
-          "metric": "500,834 stars",
-          "publishedAtUtc": "2026-12-16T05:33:46.0000000Z"
+          "metric": "501,695 stars",
+          "publishedAtUtc": "2026-12-16T20:46:46.0000000Z"
+        },
+        {
+          "title": "civitai",
+          "subtitle": "@civitai",
+          "summary": "A repository of models, textual inversions, and more [![Contributors][contributors-shield]][contributors-url] [![Forks][forks-shield]][forks-url]...",
+          "url": "https://github.com/civitai/civitai",
+          "category": "TypeScript",
+          "metric": "7,340 stars",
+          "publishedAtUtc": "2026-12-16T15:15:54.0000000Z"
+        },
+        {
+          "title": "Equibles",
+          "subtitle": "@daniel3303",
+          "summary": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider... Equibles Equibles is a self-hosted, open-source...",
+          "url": "https://github.com/daniel3303/Equibles",
+          "category": "C#",
+          "metric": "258 stars",
+          "publishedAtUtc": "2026-12-09T00:34:07.0000000Z"
+        },
+        {
+          "title": "agents",
+          "subtitle": "@livekit",
+          "summary": "A framework for building realtime voice AI agents \uD83E\uDD16\uD83C\uDF99️\uD83D\uDCF9 Check out AgentsJS What is Agents?",
+          "url": "https://github.com/livekit/agents",
+          "category": "Python",
+          "metric": "15,612 stars",
+          "publishedAtUtc": "2026-12-16T20:46:37.0000000Z"
         }
       ]
     }
@@ -139,8 +139,8 @@
       "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
       "url": "https://github.com/2dust/v2rayN",
       "category": "C#",
-      "metric": "122,912 stars",
-      "publishedAtUtc": "2026-12-16T05:03:49.0000000Z"
+      "metric": "122,981 stars",
+      "publishedAtUtc": "2026-12-16T19:16:22.0000000Z"
     },
     {
       "title": "jellyfin",
@@ -148,8 +148,8 @@
       "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
       "url": "https://github.com/jellyfin/jellyfin",
       "category": "C#",
-      "metric": "60,569 stars",
-      "publishedAtUtc": "2026-12-16T05:29:11.0000000Z"
+      "metric": "60,587 stars",
+      "publishedAtUtc": "2026-12-16T20:30:59.0000000Z"
     },
     {
       "title": "PowerShell",
@@ -157,8 +157,8 @@
       "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
       "url": "https://github.com/PowerShell/PowerShell",
       "category": "C#",
-      "metric": "56,545 stars",
-      "publishedAtUtc": "2026-12-16T05:33:50.0000000Z"
+      "metric": "56,554 stars",
+      "publishedAtUtc": "2026-12-16T20:37:34.0000000Z"
     },
     {
       "title": "Files",
@@ -166,8 +166,8 @@
       "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
       "url": "https://github.com/files-community/Files",
       "category": "C#",
-      "metric": "47,290 stars",
-      "publishedAtUtc": "2026-12-16T05:25:32.0000000Z"
+      "metric": "47,302 stars",
+      "publishedAtUtc": "2026-12-16T19:55:23.0000000Z"
     },
     {
       "title": "ShareX",
@@ -175,8 +175,8 @@
       "summary": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a... Screen capture, file sharing and productivity tool For...",
       "url": "https://github.com/ShareX/ShareX",
       "category": "C#",
-      "metric": "42,292 stars",
-      "publishedAtUtc": "2026-12-16T05:10:46.0000000Z"
+      "metric": "42,329 stars",
+      "publishedAtUtc": "2026-12-16T20:09:57.0000000Z"
     },
     {
       "title": "aspnetcore",
@@ -184,8 +184,8 @@
       "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
       "url": "https://github.com/dotnet/aspnetcore",
       "category": "C#",
-      "metric": "38,582 stars",
-      "publishedAtUtc": "2026-12-15T23:41:57.0000000Z"
+      "metric": "38,584 stars",
+      "publishedAtUtc": "2026-12-16T18:41:32.0000000Z"
     }
   ]
 }
