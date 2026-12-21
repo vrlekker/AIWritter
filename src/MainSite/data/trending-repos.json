@@ -1,5 +1,5 @@
 ﻿{
-  "generatedAtUtc": "2026-12-21T04:00:26.9233430Z",
+  "generatedAtUtc": "2026-12-21T20:48:42.2093797Z",
   "featuredFeedId": "csharp-repos",
   "totalItemCount": 12,
   "feeds": [
@@ -17,8 +17,8 @@
           "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
           "url": "https://github.com/2dust/v2rayN",
           "category": "C#",
-          "metric": "123,318 stars",
-          "publishedAtUtc": "2026-12-21T02:56:58.0000000Z"
+          "metric": "123,387 stars",
+          "publishedAtUtc": "2026-12-21T20:41:34.0000000Z"
         },
         {
           "title": "jellyfin",
@@ -26,8 +26,8 @@
           "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
           "url": "https://github.com/jellyfin/jellyfin",
           "category": "C#",
-          "metric": "60,740 stars",
-          "publishedAtUtc": "2026-12-21T03:52:43.0000000Z"
+          "metric": "60,770 stars",
+          "publishedAtUtc": "2026-12-21T20:23:05.0000000Z"
         },
         {
           "title": "PowerShell",
@@ -35,8 +35,8 @@
           "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
           "url": "https://github.com/PowerShell/PowerShell",
           "category": "C#",
-          "metric": "56,606 stars",
-          "publishedAtUtc": "2026-12-21T03:05:07.0000000Z"
+          "metric": "56,616 stars",
+          "publishedAtUtc": "2026-12-21T15:34:03.0000000Z"
         },
         {
           "title": "Files",
@@ -44,8 +44,17 @@
           "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
           "url": "https://github.com/files-community/Files",
           "category": "C#",
-          "metric": "47,429 stars",
-          "publishedAtUtc": "2026-12-21T03:36:12.0000000Z"
+          "metric": "47,443 stars",
+          "publishedAtUtc": "2026-12-21T17:16:09.0000000Z"
+        },
+        {
+          "title": "ShareX",
+          "subtitle": "@ShareX",
+          "summary": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a... Screen capture, file sharing and productivity tool For...",
+          "url": "https://github.com/ShareX/ShareX",
+          "category": "C#",
+          "metric": "42,523 stars",
+          "publishedAtUtc": "2026-12-21T20:18:25.0000000Z"
         },
         {
           "title": "aspnetcore",
@@ -53,17 +62,8 @@
           "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
           "url": "https://github.com/dotnet/aspnetcore",
           "category": "C#",
-          "metric": "38,585 stars",
-          "publishedAtUtc": "2026-12-21T00:42:32.0000000Z"
-        },
-        {
-          "title": "Filee",
-          "subtitle": "@KnifeLemon",
-          "summary": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
-          "url": "https://github.com/KnifeLemon/Filee",
-          "category": "C#",
-          "metric": "38,057 stars",
-          "publishedAtUtc": "2026-12-21T03:59:05.0000000Z"
+          "metric": "38,583 stars",
+          "publishedAtUtc": "2026-12-21T20:19:06.0000000Z"
         }
       ]
     },
@@ -76,58 +76,58 @@
       "sourceQuery": "topic:ai stars:>150 archived:false",
       "items": [
         {
-          "title": "hermes-agent",
-          "subtitle": "@NousResearch",
-          "summary": "The agent that grows with you Hermes Agent ☤ The self-improving AI agent from MIT &nbsp; English · Español · 简体中文 · اردو Hermes remembers your preferences, searches...",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "category": "Python",
-          "metric": "274,933 stars",
-          "publishedAtUtc": "2026-12-21T03:59:12.0000000Z"
+          "title": "ARTEX",
+          "subtitle": "@BaaRai",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community... ARTEX Autonomous penetration testing that keeps its receipts.",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "category": "Go",
+          "metric": "48,636 stars",
+          "publishedAtUtc": "2026-12-21T20:48:35.0000000Z"
         },
         {
-          "title": "t3code",
-          "subtitle": "@pingdotgg",
-          "summary": "The best way to control Claude Code, Codex and more from any computer or phone T3 Code The open-source control plane for coding agents.",
-          "url": "https://github.com/pingdotgg/t3code",
+          "title": "rea",
+          "subtitle": "@morluto",
+          "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: REA: Reverse Engineer Anything See a feature you like.",
+          "url": "https://github.com/morluto/rea",
           "category": "TypeScript",
-          "metric": "106,775 stars",
-          "publishedAtUtc": "2026-12-21T03:59:24.0000000Z"
+          "metric": "506,680 stars",
+          "publishedAtUtc": "2026-12-21T20:47:29.0000000Z"
         },
         {
-          "title": "awesome-agent-skills",
-          "subtitle": "@JackyST0",
-          "summary": "\uD83E\uDD16 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具 Awesome Agent Skills English 简体中文 A directory of Agent Skills and collections for code review, data...",
-          "url": "https://github.com/JackyST0/awesome-agent-skills",
+          "title": "agentmemory",
+          "subtitle": "@rohitg00",
+          "summary": "1 Persistent memory for AI coding agents based on real-world benchmarks AgentMemory gives AI agents persistent, local-first memory.",
+          "url": "https://github.com/rohitg00/agentmemory",
+          "category": "TypeScript",
+          "metric": "31,040 stars",
+          "publishedAtUtc": "2026-12-21T18:38:40.0000000Z"
+        },
+        {
+          "title": "openbrowser-ai",
+          "subtitle": "@billy-enrizky",
+          "summary": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a... OpenBrowser AI browser automation, powered by code.",
+          "url": "https://github.com/billy-enrizky/openbrowser-ai",
+          "category": "Python",
+          "metric": "457 stars",
+          "publishedAtUtc": "2026-12-20T13:28:54.0000000Z"
+        },
+        {
+          "title": "genoffice",
+          "subtitle": "@genspark-ai",
+          "summary": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus... GenOffice The world's first full-featured open-source AI...",
+          "url": "https://github.com/genspark-ai/genoffice",
+          "category": "TypeScript",
+          "metric": "15,596 stars",
+          "publishedAtUtc": "2026-12-21T20:28:12.0000000Z"
+        },
+        {
+          "title": "TypeChat",
+          "subtitle": "@microsoft",
+          "summary": "TypeChat is a library that makes it easy to build natural language interfaces using types. Building natural language interfaces has traditionally been difficult.",
+          "url": "https://github.com/microsoft/TypeChat",
           "category": "JavaScript",
-          "metric": "678 stars",
-          "publishedAtUtc": "2026-12-20T04:11:21.0000000Z"
-        },
-        {
-          "title": "qwen-code",
-          "subtitle": "@QwenLM",
-          "summary": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model... The open-source AI coding agent for your terminal, editor...",
-          "url": "https://github.com/QwenLM/qwen-code",
-          "category": "TypeScript",
-          "metric": "31,504 stars",
-          "publishedAtUtc": "2026-12-21T03:58:55.0000000Z"
-        },
-        {
-          "title": "deepchat",
-          "subtitle": "@ThinkInAIXYZ",
-          "summary": "\uD83D\uDC2CDeepChat - A smart assistant that connects powerful AI to your personal world DeepChat - Open-Source Local-First AI Agent Desktop Client DeepChat is an open-source, local-first...",
-          "url": "https://github.com/ThinkInAIXYZ/deepchat",
-          "category": "TypeScript",
-          "metric": "6,456 stars",
-          "publishedAtUtc": "2026-12-21T00:01:47.0000000Z"
-        },
-        {
-          "title": "MakeMoneyWithAI",
-          "subtitle": "@garylab",
-          "summary": "A list of open-source AI projects you can use to generate income easily. Make Money With AI Make Money With AI is a curated list of AI tools and projects that help you turn...",
-          "url": "https://github.com/garylab/MakeMoneyWithAI",
-          "category": "Python",
-          "metric": "1,357 stars",
-          "publishedAtUtc": "2026-12-20T22:55:35.0000000Z"
+          "metric": "8,693 stars",
+          "publishedAtUtc": "2026-12-21T12:57:37.0000000Z"
         }
       ]
     }
@@ -139,8 +139,8 @@
       "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
       "url": "https://github.com/2dust/v2rayN",
       "category": "C#",
-      "metric": "123,318 stars",
-      "publishedAtUtc": "2026-12-21T02:56:58.0000000Z"
+      "metric": "123,387 stars",
+      "publishedAtUtc": "2026-12-21T20:41:34.0000000Z"
     },
     {
       "title": "jellyfin",
@@ -148,8 +148,8 @@
       "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
       "url": "https://github.com/jellyfin/jellyfin",
       "category": "C#",
-      "metric": "60,740 stars",
-      "publishedAtUtc": "2026-12-21T03:52:43.0000000Z"
+      "metric": "60,770 stars",
+      "publishedAtUtc": "2026-12-21T20:23:05.0000000Z"
     },
     {
       "title": "PowerShell",
@@ -157,8 +157,8 @@
       "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
       "url": "https://github.com/PowerShell/PowerShell",
       "category": "C#",
-      "metric": "56,606 stars",
-      "publishedAtUtc": "2026-12-21T03:05:07.0000000Z"
+      "metric": "56,616 stars",
+      "publishedAtUtc": "2026-12-21T15:34:03.0000000Z"
     },
     {
       "title": "Files",
@@ -166,8 +166,17 @@
       "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
       "url": "https://github.com/files-community/Files",
       "category": "C#",
-      "metric": "47,429 stars",
-      "publishedAtUtc": "2026-12-21T03:36:12.0000000Z"
+      "metric": "47,443 stars",
+      "publishedAtUtc": "2026-12-21T17:16:09.0000000Z"
+    },
+    {
+      "title": "ShareX",
+      "subtitle": "@ShareX",
+      "summary": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a... Screen capture, file sharing and productivity tool For...",
+      "url": "https://github.com/ShareX/ShareX",
+      "category": "C#",
+      "metric": "42,523 stars",
+      "publishedAtUtc": "2026-12-21T20:18:25.0000000Z"
     },
     {
       "title": "aspnetcore",
@@ -175,17 +184,8 @@
       "summary": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or... ASP.NET Core ============ ASP.NET Core is an open-source...",
       "url": "https://github.com/dotnet/aspnetcore",
       "category": "C#",
-      "metric": "38,585 stars",
-      "publishedAtUtc": "2026-12-21T00:42:32.0000000Z"
-    },
-    {
-      "title": "Filee",
-      "subtitle": "@KnifeLemon",
-      "summary": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
-      "url": "https://github.com/KnifeLemon/Filee",
-      "category": "C#",
-      "metric": "38,057 stars",
-      "publishedAtUtc": "2026-12-21T03:59:05.0000000Z"
+      "metric": "38,583 stars",
+      "publishedAtUtc": "2026-12-21T20:19:06.0000000Z"
     }
   ]
 }
