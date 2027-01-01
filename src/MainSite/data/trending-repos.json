@@ -1,5 +1,5 @@
 ﻿{
-  "generatedAtUtc": "2027-01-01T05:26:40.9848846Z",
+  "generatedAtUtc": "2027-01-01T19:27:40.9182470Z",
   "featuredFeedId": "csharp-repos",
   "totalItemCount": 12,
   "feeds": [
@@ -17,8 +17,8 @@
           "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
           "url": "https://github.com/2dust/v2rayN",
           "category": "C#",
-          "metric": "124,254 stars",
-          "publishedAtUtc": "2027-01-01T05:16:58.0000000Z"
+          "metric": "124,314 stars",
+          "publishedAtUtc": "2027-01-01T18:32:35.0000000Z"
         },
         {
           "title": "jellyfin",
@@ -26,8 +26,8 @@
           "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
           "url": "https://github.com/jellyfin/jellyfin",
           "category": "C#",
-          "metric": "61,203 stars",
-          "publishedAtUtc": "2027-01-01T05:22:26.0000000Z"
+          "metric": "61,232 stars",
+          "publishedAtUtc": "2027-01-01T17:29:19.0000000Z"
         },
         {
           "title": "PowerShell",
@@ -35,8 +35,8 @@
           "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
           "url": "https://github.com/PowerShell/PowerShell",
           "category": "C#",
-          "metric": "56,769 stars",
-          "publishedAtUtc": "2027-01-01T05:10:34.0000000Z"
+          "metric": "56,777 stars",
+          "publishedAtUtc": "2027-01-01T17:43:27.0000000Z"
         },
         {
           "title": "Files",
@@ -44,8 +44,8 @@
           "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
           "url": "https://github.com/files-community/Files",
           "category": "C#",
-          "metric": "47,642 stars",
-          "publishedAtUtc": "2027-01-01T02:38:11.0000000Z"
+          "metric": "47,661 stars",
+          "publishedAtUtc": "2027-01-01T19:22:04.0000000Z"
         },
         {
           "title": "ShareX",
@@ -53,8 +53,8 @@
           "summary": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a... Screen capture, file sharing and productivity tool For...",
           "url": "https://github.com/ShareX/ShareX",
           "category": "C#",
-          "metric": "42,923 stars",
-          "publishedAtUtc": "2027-01-01T04:31:02.0000000Z"
+          "metric": "42,944 stars",
+          "publishedAtUtc": "2027-01-01T19:13:53.0000000Z"
         },
         {
           "title": "Filee",
@@ -62,8 +62,8 @@
           "summary": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
           "url": "https://github.com/KnifeLemon/Filee",
           "category": "C#",
-          "metric": "41,553 stars",
-          "publishedAtUtc": "2027-01-01T05:22:00.0000000Z"
+          "metric": "41,710 stars",
+          "publishedAtUtc": "2027-01-01T19:26:09.0000000Z"
         }
       ]
     },
@@ -76,22 +76,40 @@
       "sourceQuery": "topic:ai stars:>150 archived:false",
       "items": [
         {
+          "title": "NeverD",
+          "subtitle": "@NeverSight",
+          "summary": "The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP] Languages: English 简体中文 繁體中文 日本語 한국어 Français Deutsch Español Italiano Русский العربية...",
+          "url": "https://github.com/NeverSight/NeverD",
+          "category": "C++",
+          "metric": "590 stars",
+          "publishedAtUtc": "2026-12-31T13:59:45.0000000Z"
+        },
+        {
+          "title": "openchamber",
+          "subtitle": "@openchamber",
+          "summary": "Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your... OpenChamber English 简体中文 [!IMPORTANT] \uD83C\uDF84 Our team is on...",
+          "url": "https://github.com/openchamber/openchamber",
+          "category": "TypeScript",
+          "metric": "14,210 stars",
+          "publishedAtUtc": "2027-01-01T19:27:42.0000000Z"
+        },
+        {
+          "title": "awesome-kubernetes",
+          "subtitle": "@nubenetes",
+          "summary": "A curated list of awesome references collected since 2018. Nubenetes: The Intelligent Cloud Native Archive Nubenetes is a high-density, curated archive of the Kubernetes, Cloud...",
+          "url": "https://github.com/nubenetes/awesome-kubernetes",
+          "category": "HTML",
+          "metric": "678 stars",
+          "publishedAtUtc": "2026-12-28T09:09:28.0000000Z"
+        },
+        {
           "title": "hermes-agent",
           "subtitle": "@NousResearch",
           "summary": "The agent that grows with you Hermes Agent ☤ The self-improving AI agent from MIT &nbsp; English · Español · 简体中文 · اردو Hermes remembers your preferences, searches...",
           "url": "https://github.com/NousResearch/hermes-agent",
           "category": "Python",
-          "metric": "278,609 stars",
-          "publishedAtUtc": "2027-01-01T05:26:03.0000000Z"
-        },
-        {
-          "title": "t3code",
-          "subtitle": "@pingdotgg",
-          "summary": "The best way to control Claude Code, Codex and more from any computer or phone T3 Code The open-source control plane for coding agents.",
-          "url": "https://github.com/pingdotgg/t3code",
-          "category": "TypeScript",
-          "metric": "119,690 stars",
-          "publishedAtUtc": "2027-01-01T05:25:03.0000000Z"
+          "metric": "278,749 stars",
+          "publishedAtUtc": "2027-01-01T19:27:43.0000000Z"
         },
         {
           "title": "Decepticon",
@@ -99,35 +117,17 @@
           "summary": "Autonomous Hacking Agent for Red Team Let us guess — it runs nmap and writes a report.\" Early access for macOS, Windows and Linux Install · Claude Code &amp; Codex · Python SDK...",
           "url": "https://github.com/BitterSecurity/Decepticon",
           "category": "Python",
-          "metric": "33,326 stars",
-          "publishedAtUtc": "2027-01-01T05:26:35.0000000Z"
+          "metric": "33,944 stars",
+          "publishedAtUtc": "2027-01-01T19:27:35.0000000Z"
         },
         {
-          "title": "qm",
-          "subtitle": "@yc-software",
-          "summary": "Multiplayer agent harness for teams Self-host always-on agents in your own cloud, with your own model keys.",
-          "url": "https://github.com/yc-software/qm",
+          "title": "hyperframes",
+          "subtitle": "@heygen-com",
+          "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames... The open-source AI video editor: create, edit, remake.",
+          "url": "https://github.com/heygen-com/hyperframes",
           "category": "TypeScript",
-          "metric": "16,756 stars",
-          "publishedAtUtc": "2027-01-01T02:07:33.0000000Z"
-        },
-        {
-          "title": "comfy-cli",
-          "subtitle": "@Comfy-Org",
-          "summary": "CLI for using ComfyUI comfy-cli: A Command Line Tool for ComfyUI comfy-cli is a command-line tool for installing, running, and extending ComfyUI — the...",
-          "url": "https://github.com/Comfy-Org/comfy-cli",
-          "category": "Python",
-          "metric": "1,100 stars",
-          "publishedAtUtc": "2026-12-31T20:40:06.0000000Z"
-        },
-        {
-          "title": "openship",
-          "subtitle": "@oblien",
-          "summary": "Self-hosted deployment platform Openship Open-source, self-hostable deployment platform with built-in CI/CD.",
-          "url": "https://github.com/oblien/openship",
-          "category": "TypeScript",
-          "metric": "15,675 stars",
-          "publishedAtUtc": "2027-01-01T05:23:03.0000000Z"
+          "metric": "118,102 stars",
+          "publishedAtUtc": "2027-01-01T19:26:34.0000000Z"
         }
       ]
     }
@@ -139,8 +139,8 @@
       "summary": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others v2rayN A GUI client for Windows, Linux and macOS.",
       "url": "https://github.com/2dust/v2rayN",
       "category": "C#",
-      "metric": "124,254 stars",
-      "publishedAtUtc": "2027-01-01T05:16:58.0000000Z"
+      "metric": "124,314 stars",
+      "publishedAtUtc": "2027-01-01T18:32:35.0000000Z"
     },
     {
       "title": "jellyfin",
@@ -148,8 +148,8 @@
       "summary": "The Free Software Media System - Server Backend & API Jellyfin The Free Software Media System -- -- Jellyfin is a Free Software Media System that puts you in control of managing...",
       "url": "https://github.com/jellyfin/jellyfin",
       "category": "C#",
-      "metric": "61,203 stars",
-      "publishedAtUtc": "2027-01-01T05:22:26.0000000Z"
+      "metric": "61,232 stars",
+      "publishedAtUtc": "2027-01-01T17:29:19.0000000Z"
     },
     {
       "title": "PowerShell",
@@ -157,8 +157,8 @@
       "summary": "PowerShell for every system! ![logo][] PowerShell Welcome to the PowerShell GitHub Community!",
       "url": "https://github.com/PowerShell/PowerShell",
       "category": "C#",
-      "metric": "56,769 stars",
-      "publishedAtUtc": "2027-01-01T05:10:34.0000000Z"
+      "metric": "56,777 stars",
+      "publishedAtUtc": "2027-01-01T17:43:27.0000000Z"
     },
     {
       "title": "Files",
@@ -166,8 +166,8 @@
       "summary": "A modern file manager that helps users organize their files and folders. Our mission with Files is to build the best file manager for Windows, and we’re proud to be building it...",
       "url": "https://github.com/files-community/Files",
       "category": "C#",
-      "metric": "47,642 stars",
-      "publishedAtUtc": "2027-01-01T02:38:11.0000000Z"
+      "metric": "47,661 stars",
+      "publishedAtUtc": "2027-01-01T19:22:04.0000000Z"
     },
     {
       "title": "ShareX",
@@ -175,8 +175,8 @@
       "summary": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a... Screen capture, file sharing and productivity tool For...",
       "url": "https://github.com/ShareX/ShareX",
       "category": "C#",
-      "metric": "42,923 stars",
-      "publishedAtUtc": "2027-01-01T04:31:02.0000000Z"
+      "metric": "42,944 stars",
+      "publishedAtUtc": "2027-01-01T19:13:53.0000000Z"
     },
     {
       "title": "Filee",
@@ -184,8 +184,8 @@
       "summary": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint... A free, open-source file converter you use by dragging.",
       "url": "https://github.com/KnifeLemon/Filee",
       "category": "C#",
-      "metric": "41,553 stars",
-      "publishedAtUtc": "2027-01-01T05:22:00.0000000Z"
+      "metric": "41,710 stars",
+      "publishedAtUtc": "2027-01-01T19:26:09.0000000Z"
     }
   ]
 }
